@@ -9,3 +9,23 @@ logo = "assets/logo.svg"
 shloka = "यथा शिखा मयूराणां नागानां मणयो यथा ।\nतद्वद्वेदाङ्गशास्त्राणां गणितं मूर्धनि स्थितम् ॥"
 shloka_meaning = "Like the crest of a peacock or the jewel of a serpent, mathematics stands at the head of the Vedāṅga sciences."
 shloka_source = "Vedāṅga Jyotiṣa, Yājuṣa recension 4 (the Ārca recension, v. 35, reads ज्योतिषं for गणितं)"
+
+# the home page (scripts/build-site.py): the pitch and three ideas
+lead = "Answers as you type."
+more = "ganit is the calculator and converter for Vyom: math, units, currency and percentages through qalc, the answer as you type, its other forms beside it, and a tape you can go back through."
+still = "assets/tour/still.webp"   # the panel alone, on M82 (until its tour is made)
+
+[[ideas]]
+title = "Answers as you type"
+text = "No equals key: the answer is there while you type."
+icon = "bolt"
+
+[[ideas]]
+title = "A tape"
+text = "Enter keeps the answer on the tape and stays open."
+icon = "file"
+
+[[ideas]]
+title = "Units and currency"
+text = "From and To side by side, with exchange rates you can trust."
+icon = "live"
