@@ -29,3 +29,38 @@ icon = "file"
 title = "Units and currency"
 text = "From and To side by side, with exchange rates you can trust."
 icon = "live"
+
+# the tour on the home page (made by ~/dotfiles/tour: make.sh ganit /home/yash/.cache/vayu-tours/wt-pub/ganit); times in seconds
+[tour]
+len = 39
+label = "A 39 second tour of ganit: answers as you type, units and money, a tape you can walk, a converter, one tab over"
+
+[[tour.chapters]]
+t = 0
+name = "ganit"
+keys = []
+
+[[tour.chapters]]
+t = 6.0
+name = "Answers as you type"
+keys = ["Super", "C"]
+
+[[tour.chapters]]
+t = 13.0
+name = "Units and money"
+keys = ["↵"]
+
+[[tour.chapters]]
+t = 23.0
+name = "A tape you can walk"
+keys = ["Esc", "k"]
+
+[[tour.chapters]]
+t = 26.0
+name = "A converter, one tab over"
+keys = ["Tab"]
+
+[[tour.chapters]]
+t = 34.8
+name = "Install"
+keys = []
